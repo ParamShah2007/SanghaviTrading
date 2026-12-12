@@ -1,0 +1,19 @@
+﻿# Local WordPress configuration and secrets
+/wp-config.php
+/.htaccess
+
+# User uploaded media and generated runtime files
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup*/
+*.log
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

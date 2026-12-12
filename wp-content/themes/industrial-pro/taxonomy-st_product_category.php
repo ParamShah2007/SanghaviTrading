@@ -1,0 +1,11 @@
+<?php
+/** Product category archive. */
+get_header();
+$term = get_queried_object();
+?>
+<main id="main-content">
+	<section class="page-hero"><div class="container"><p class="eyebrow eyebrow--light"><span></span> <?php esc_html_e( 'Product category', 'industrial-pro' ); ?></p><h1><?php single_term_title(); ?></h1><?php if ( term_description() ) : ?><div class="page-hero__intro"><?php echo wp_kses_post( term_description() ); ?></div><?php else : ?><p class="page-hero__intro"><?php esc_html_e( '[Add a verified category description in Products > Product Categories.]', 'industrial-pro' ); ?></p><?php endif; ?></div></section>
+	<section class="section"><div class="container"><p class="category-product-count"><?php echo esc_html( sprintf( _n( '%s product', '%s products', (int) $term->count, 'industrial-pro' ), number_format_i18n( $term->count ) ) ); ?></p><div class="product-grid"><?php if ( have_posts() ) : while ( have_posts() ) : the_post(); get_template_part( 'template-parts/product-card' ); endwhile; else : ?><div class="empty-state empty-state--wide"><div><h2><?php esc_html_e( 'No products have been added to this category yet.', 'industrial-pro' ); ?></h2><p><?php esc_html_e( 'Products assigned to this category will appear here.', 'industrial-pro' ); ?></p></div></div><?php endif; ?></div><?php the_posts_pagination(); ?></div></section>
+	<section class="cta-band"><div class="container cta-band__inner"><div><p class="eyebrow eyebrow--light"><span></span> <?php esc_html_e( 'Business enquiries', 'industrial-pro' ); ?></p><h2><?php esc_html_e( 'Ask about this category', 'industrial-pro' ); ?></h2><p><?php echo esc_html( sprintf( __( 'Send Sanghavi Trading an enquiry about %s.', 'industrial-pro' ), single_term_title( '', false ) ) ); ?></p></div><div class="cta-band__actions"><a class="button button--primary" href="<?php echo esc_url( add_query_arg( 'category', $term->name, home_url( '/request-a-quote/' ) ) ); ?>"><?php esc_html_e( 'Request a Quote', 'industrial-pro' ); ?><span aria-hidden="true">↗</span></a><a class="button button--light" href="<?php echo esc_url( home_url( '/products/' ) ); ?>"><?php esc_html_e( 'View All Products', 'industrial-pro' ); ?></a></div></div></section>
+</main>
+<?php get_footer(); ?>

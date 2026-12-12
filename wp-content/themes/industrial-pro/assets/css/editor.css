@@ -1,0 +1,44 @@
+/* Match editable block content to the public Sanghavi design system. */
+:root {
+	--editor-orange: #e86a17;
+	--editor-blue: #0b2442;
+	--editor-ink: #0f172a;
+	--editor-muted: #617083;
+	--editor-line: #dce3ea;
+	--editor-font: Inter, "Segoe UI", Arial, sans-serif;
+	--editor-radius: 2px;
+}
+
+.editor-styles-wrapper {
+	color: var(--editor-ink);
+	font-family: var(--editor-font);
+	font-size: 16px;
+	line-height: 1.7;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+	color: #07192d;
+	font-family: var(--editor-font);
+	font-weight: 650;
+	line-height: 1.2;
+}
+
+.editor-styles-wrapper a { color: var(--editor-blue); }
+.editor-styles-wrapper a:hover { color: var(--editor-orange); }
+.editor-styles-wrapper .wp-block-button__link {
+	border-radius: var(--editor-radius);
+	color: #fff;
+	background: var(--editor-orange);
+}
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link {
+	border: 1px solid var(--editor-blue);
+	color: var(--editor-blue);
+	background: transparent;
+}
+.editor-styles-wrapper .wp-block-image img { height: auto; }
+.editor-styles-wrapper .wp-block-separator { border-color: var(--editor-line); }

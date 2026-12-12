@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" role="img" aria-labelledby="title description">
+  <title id="title">Industrial scene placeholder</title>
+  <desc id="description">A geometric illustration of a modern industrial facility, provided as a replaceable placeholder.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f5f8"/>
+      <stop offset="1" stop-color="#d9e4ed"/>
+    </linearGradient>
+    <linearGradient id="hall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3476aa"/>
+      <stop offset="1" stop-color="#174a8b"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172c43" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#172c43" stop-opacity=".38"/>
+    </linearGradient>
+    <pattern id="windows" width="62" height="70" patternUnits="userSpaceOnUse">
+      <rect x="5" y="6" width="42" height="43" rx="2" fill="#dbe7ef" fill-opacity=".79"/>
+      <path d="M26 6v43M5 27h42" stroke="#174a8b" stroke-opacity=".36" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="1800" height="1100" fill="url(#sky)"/>
+  <circle cx="1370" cy="190" r="105" fill="#f47b20" fill-opacity=".13"/>
+  <circle cx="1370" cy="190" r="67" fill="#f47b20" fill-opacity=".17"/>
+  <path d="M0 555 230 440l193 91 261-185 237 123 206-155 320 191 353-94v689H0z" fill="#becbd5" fill-opacity=".56"/>
+  <path d="M0 667 311 511l239 127 283-213 275 133 272-184 420 223v503H0z" fill="#9fb1bf" fill-opacity=".42"/>
+  <path d="M0 841 272 730l281 88 248-136 234 87 293-128 472 136v323H0z" fill="#9badbb" fill-opacity=".5"/>
+  <path d="M0 907 1800 760v340H0z" fill="#73889a" fill-opacity=".3"/>
+  <g stroke="#174a8b" stroke-width="16" stroke-linejoin="round">
+    <path d="M205 790V448l222-122 234 118v352" fill="url(#hall)"/>
+    <path d="M427 326v464" fill="none" stroke="#f47b20" stroke-width="12"/>
+    <path d="M205 448h456" fill="none" stroke="#d6e1e9" stroke-width="12"/>
+    <path d="M700 790V330l298-160 310 161v459" fill="url(#hall)"/>
+    <path d="M998 170v620" fill="none" stroke="#f47b20" stroke-width="12"/>
+    <path d="M700 330h608" fill="none" stroke="#d6e1e9" stroke-width="12"/>
+    <path d="M1015 790V483l200-109 207 108v308" fill="#235e98"/>
+  </g>
+  <path d="M220 472h426v202H220zM721 354h565v315H721zM1036 500h365v171h-365z" fill="url(#windows)" opacity=".85"/>
+  <path d="M150 788h1315" stroke="#174a8b" stroke-width="26" stroke-linecap="square"/>
+  <path d="M0 857h1800v243H0z" fill="#e9eef1"/>
+  <path d="M0 905h1800v195H0z" fill="url(#shadow)"/>
+  <path d="m1152 798 370-141 202 101-378 145z" fill="#f47b20" fill-opacity=".88"/>
+  <path d="m1346 793 177-68 125 56-177 69z" fill="#f8aa66"/>
+  <path d="M0 1023 1800 884" stroke="#fff" stroke-opacity=".55" stroke-width="9" stroke-dasharray="38 32"/>
+  <rect x="38" y="34" width="342" height="48" rx="24" fill="#fff" fill-opacity=".86"/>
+  <text x="60" y="65" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#174a8b">REPLACE WITH COMPANY IMAGE</text>
+</svg>
